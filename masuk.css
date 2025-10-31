@@ -1,0 +1,709 @@
+@import url("https://fonts.googleapis.com/css2?family=poppins:wght@300;400;500;600;700;800;900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  border: none;
+  outline: none;
+  scroll-behavior: smooth;
+  font-family: "poppins", sans-serif;
+}
+:root {
+  --bg-color: #081b29;
+  --second-bd-color: #112e42;
+  --text-color: #ededed;
+  --main-color: #00abf0;
+}
+
+html {
+  font-size: 62.5%;
+  overflow-x: hidden;
+}
+body {
+  background: var(--bg-color);
+  color: var(--text-color);
+}
+.logo {
+  position: relative;
+  font-size: 2.5rem;
+  color: var(--text-color);
+  font-weight: 600;
+  overflow: hidden; /* Penting untuk menyembunyikan elemen yang keluar dari container */
+}
+
+.logo::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  background: #081b29;
+  animation: slideRight 1s ease forwards;
+  animation-delay: 0.4s;
+}
+
+@keyframes slideRight {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+/* Hapus class .sticky yang lama dan ganti dengan ini */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 2rem 9%;
+  background: transparent;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 100;
+}
+
+/* Ini tetap dipertahankan untuk efek sticky */
+.header.sticky {
+  background: var(--bg-color);
+}
+
+.Navbar a {
+  font-size: 1.7rem;
+  color: var(--text-color);
+  font-weight: 500;
+  margin-left: 3.5rem;
+  transition: 2s;
+}
+.Navbar a:hover,
+.Navbar a.active {
+  color: var(--main-color);
+}
+#menu-icon {
+  font-size: 3.6rem;
+  color: var(--text-color);
+  cursor: pointer;
+  display: none;
+}
+section {
+  min-height: 100vh;
+  padding: 10rem 9% 2rem;
+}
+/*bagian foto*/
+.home {
+  display: flex;
+  align-items: center;
+  padding: 0 9%;
+  position: relative;
+  background: var(--bg-color); /* Ganti dengan warna background utama Anda */
+}
+
+.home .image-container {
+  position: absolute;
+  right: 9%;
+  width: 30%;
+  height: 80vh;
+  border-radius: 380px;
+  overflow: hidden;
+  border: 2px solid var(--main-color);
+}
+
+.home .image-container::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.home .image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+:root {
+  --background-color: var(
+    --bg-color
+  ); /* Sesuaikan dengan warna background utama */
+}
+
+.home-content h1::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  background: #081b29;
+  animation: slideLeft 1s ease forwards;
+  animation-delay: 0.7s;
+}
+
+/* Definisikan animasi slideRight */
+@keyframes slideLeft {
+  0% {
+    right: 0;
+  }
+  100% {
+    right: 100%;
+  }
+}
+.home-imghover {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 45%;
+  height: 100%;
+  background: transparent;
+  transition: 3s;
+}
+.home-imghover:hover {
+  background: var(--bg-color);
+  opacity: 0.9;
+}
+.home-content {
+  max-width: 60rem;
+}
+.home-content h1 {
+  position: relative; /* Penting! Tambahkan ini */
+  font-size: 6.6rem;
+  font-weight: 500;
+  line-height: 1.3;
+  overflow: hidden; /* Tambahkan ini untuk menghindari overflow animasi */
+}
+.home-content h1 span {
+  color: var(--text-color);
+}
+.home-content .text-animate {
+  position: relative;
+  width: 32.8rem;
+}
+.home-content .text-animate h3 {
+  font-size: 3.2rem;
+  font-weight: 500;
+  color: transparent;
+  -webkit-text-stroke: 0.7px var(--main-color);
+}
+
+.home-content p {
+  position: relative;
+  font-size: 16px;
+  margin: 20px 0 40px;
+}
+.btn-box {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  width: 34.5rem;
+  height: 5rem;
+}
+.btn-box .btn {
+  position: relative;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 15rem;
+  height: 100%;
+  background: var(--main-color);
+  border: 0.2rem solid var(--main-color);
+  border-radius: 0.8rem;
+  font-size: 1.8rem;
+  font-weight: 600;
+  letter-spacing: 0.1rem;
+  color: var(--bg-color);
+  z-index: 1;
+  overflow: hidden;
+  transition: 0.5s;
+}
+.btn-box .btn:hover {
+  color: var(--main-color);
+}
+.btn-box .btn:nth-child(2) {
+  background: transparent;
+  color: var(--main-color);
+}
+.btn-box .btn:nth-child(2):hover {
+  color: var(--bg-color);
+}
+.btn-box .btn:nth-child(2)::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 100%;
+  background: var(--main-color);
+  z-index: -1;
+  transition: 0.5s;
+}
+.btn-box .btn::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 100%;
+  background: var(--bg-color);
+  z-index: -1;
+  transition: 0.5s;
+}
+.btn-box .btn:hover::before {
+  width: 100%;
+}
+.home-sci {
+  position: absolute;
+  bottom: 4rem;
+  width: 170px;
+  display: flex;
+  justify-content: space-between;
+}
+.home-sci a {
+  position: relative;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+  background: transparent;
+  border: 0.2rem solid var(--main-color);
+  border-radius: 50%;
+  font-size: 20px;
+  color: var(--main-color);
+  z-index: 1;
+  overflow: hidden;
+  transition: 0.5s;
+}
+.home-sci a::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 100%;
+  background: var(--main-color);
+  z-index: -1;
+  transition: 0.5s;
+}
+.home-sci a:hover::before {
+  width: 100%;
+}
+.home-sci a:hover {
+  color: var(--bg-color);
+}
+.about {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 2rem;
+  background: var(--second-bd-color);
+  padding-bottom: 6rem;
+}
+.about-img {
+  width: 25rem; /* Sesuaikan ukuran lebar yang diinginkan */
+  height: 25rem; /* Sesuaikan ukuran tinggi yang diinginkan */
+  position: relative;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-img img {
+  width: 90%;
+  border: 0.2rem solid var(--main-color);
+  border-radius: 50%;
+  /* Jika ingin gambar berbentuk lingkaran */
+}
+
+.about-img .circle-spin {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(0);
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  border-top: 0.2rem solid var(--second-bd-color);
+  border-bottom: 0.2rem solid var(--second-bd-color);
+  border-left: 0.2rem solid var(--main-color);
+  border-right: 0.2rem solid var(--main-color);
+}
+.heading {
+  font-size: 5rem;
+  margin-bottom: 3rem;
+  text-align: center;
+}
+span {
+  color: var(--main-color);
+}
+.about-content {
+  text-align: center;
+}
+.about-content h3 {
+  text-align: center;
+  font-size: 3.2rem;
+  font-weight: 500;
+  color: transparent;
+  -webkit-text-stroke: 0.7px var(--main-color);
+}
+
+.about-content p {
+  font-size: 1.9rem;
+  margin: 2rem 0 4rem;
+}
+.btn-box.btns {
+  display: inline-flex;
+  width: 15rem;
+}
+.btn-box.btns a::before {
+  background: var(--second-bd-color);
+}
+.education {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  min-height: auto;
+  padding-bottom: 5rem;
+}
+
+.education .education-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5rem;
+  width: 100%; /* Add this to ensure full width */
+  max-width: 1200px; /* Optional: adds a max-width for larger screens */
+}
+
+.education-row .education-column {
+  flex: 1 1 calc(50% - 2.5rem); /* Changed from 40rem to calculate half width minus gap */
+  min-width: 300px; /* Ensures columns don't get too narrow */
+}
+
+.education-column .title {
+  text-align: center;
+  font-size: 2.5rem;
+  margin: 0 0 1.5rem 2rem;
+}
+
+.education-column .education-box {
+  border-left: 0.2rem solid var(--main-color);
+}
+
+/* Add this to ensure proper nesting of experience section */
+.education-column .education-column {
+  flex: 1 1 100%; /* Nested columns should take full width */
+}
+.education-box .education-content {
+  position: relative;
+  padding-left: 2rem;
+}
+.education-content .content {
+  position: relative;
+  padding: 1.5rem;
+  border: 0.2rem solid var(--main-color);
+  border-radius: 0.6rem;
+  margin-bottom: 2rem;
+  overflow: hidden;
+  z-index: 1;
+}
+.education-content .content .year {
+  font-size: 1.5rem;
+  color: var(--main-color);
+  padding-bottom: 0.5rem;
+}
+
+.education-content .content h3 {
+  font-size: 2rem;
+}
+.education-content .content p {
+  font-size: 1.6rem;
+  padding-top: 0.5rem;
+}
+.education-box .education-content::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -1.1rem;
+  width: 2rem;
+  height: 2rem;
+  background: var(--main-color);
+  border-radius: 50%;
+}
+.education-content .content::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0; /* Mulai dari 0 untuk efek transisi */
+  height: 100%;
+  background: var(--second-bd-color);
+  z-index: -1;
+  transition: 0.5s ease; /* Menambahkan ease untuk transisi lebih halus */
+}
+.education-content .content:hover::before {
+  width: 100%;
+}
+.education-content .content * {
+  position: relative;
+  transition: color 0.5s;
+}
+
+.skills {
+  min-height: auto;
+  padding-bottom: 7rem;
+  background: var(--second-bd-color);
+}
+.skills .skills-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5rem;
+}
+.skills-row .skills-column {
+  flex: 1 1 40rem;
+}
+.skills-column .title {
+  margin: 0 0 1.5rem;
+  text-align: center;
+  font-size: 3.2rem;
+  font-weight: 500;
+  color: transparent;
+  -webkit-text-stroke: 0.7px var(--main-color);
+}
+.skills-box .skills-content {
+  position: relative;
+  border: 0.2rem solid var(--main-color);
+  border-radius: 0.6rem;
+  padding: 0.5rem 1.5rem;
+  z-index: 1;
+  overflow: hidden;
+}
+.skills-content .progress {
+  padding: 1rem 0;
+}
+.skills-box .skills-content::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  background: var(--background-color);
+  transition: 0.5s;
+}
+.skills-box .skills-content:hover::before {
+  width: 0;
+}
+
+.skills-content .progress h3 {
+  font-size: 1.7rem;
+  display: flex;
+  justify-content: space-between;
+}
+.skills-content .progress h3 span {
+  color: var(--text-color);
+}
+.skills-content .progress .bar {
+  height: 2.5rem;
+  border-radius: 0.6rem;
+  border: 0.2rem solid var(--main-color);
+  padding: 0.5rem;
+  margin: 1rem 0;
+}
+.skills-content .progress .bar span {
+  display: block;
+  height: 100%;
+  border-radius: 0.3rem;
+  background: var(--main-color);
+}
+.skills-column:nth-child(1) .skills-content .progress:nth-child(1) .bar span {
+  width: 90%;
+}
+.skills-column:nth-child(1) .skills-content .progress:nth-child(2) .bar span {
+  width: 80%;
+}
+.skills-column:nth-child(1) .skills-content .progress:nth-child(3) .bar span {
+  width: 75%;
+}
+.skills-column:nth-child(1) .skills-content .progress:nth-child(4) .bar span {
+  width: 50%;
+}
+.skills-column:nth-child(2) .skills-content .progress:nth-child(1) .bar span {
+  width: 90%;
+}
+.skills-column:nth-child(2) .skills-content .progress:nth-child(2) .bar span {
+  width: 80%;
+}
+.skills-column:nth-child(2) .skills-content .progress:nth-child(3) .bar span {
+  width: 75%;
+}
+.skills-column:nth-child(2) .skills-content .progress:nth-child(4) .bar span {
+  width: 50%;
+}
+
+.contact {
+  min-height: auto;
+  padding-bottom: 7rem;
+}
+.contact form {
+  max-width: 70rem;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.contact form .input-box {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.contact form .input-box .input-field {
+  position: relative;
+  width: 49%;
+  margin: 0.8rem 0;
+}
+.contact form .input-box .input-field input,
+.contact form .textarea-field textarea {
+  width: 100%;
+  height: 100%;
+  padding: 1.5rem;
+  font-size: 1.6rem;
+  color: var(--text-color);
+  background: transparent;
+  border-radius: 0.6rem;
+  border: 0.2rem solid var(--main-color);
+}
+.contact form .input-box .input-field input::placeholder,
+.contact form .textarea-field textarea::placeholder {
+  color: var(--text-color);
+}
+.contact form .textarea-field {
+  position: relative;
+  margin: 0.8rem 0 2.7rem;
+  display: flex;
+}
+.contact form .textarea-field textarea {
+  resize: none;
+}
+.contact form .btn-box.btns .btn {
+  cursor: pointer;
+}
+.contact form .focus {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 100%;
+  background: var(--second-bd-color);
+  border-radius: 0.6rem;
+  z-index: -1;
+  transition: 0.5s;
+}
+.contact form .input-box .input-field input:focus ~ .focus,
+.contact form .input-box .input-field input:valid ~ .focus,
+.contact form .input-field textarea:focus ~ .focus,
+.contact form .input-field textarea:valid ~ .focus {
+  width: 100%;
+}
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 2rem 9%;
+  background: var(--second-bd-color);
+}
+
+.footer-text p {
+  font-size: 1.6rem;
+}
+
+.footer-icontop a {
+  position: relative;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0.8rem;
+  background: var(--main-color);
+  border: 0.2rem solid var(--main-color);
+  border-radius: 0.6rem;
+  overflow: hidden; /* Added to contain the pseudo-element */
+  transition: all 0.5s ease; /* Smoother transition */
+}
+
+.footer-icontop a::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0; /* Start off-screen */
+  width: 0;
+  height: 100%;
+  color: var(--second-bd-color); /* Use a variable for hover color */
+  z-index: -1;
+  transition: left 0.5s ease;
+}
+
+.footer-icontop a:hover::before {
+  width: 100%;
+}
+
+.footer-icontop a i {
+  font-size: 2.4rem;
+  color: var(--bg-color);
+  position: relative;
+  transition: 0.5s;
+  z-index: 1; /* Ensure icon stays on top */
+}
+.footer-icontop a:hover i {
+  color: var(--main-color);
+}
+
+/*BREAKPOINTS*/
+
+@media (max-width: 1200px) {
+  html {
+    font-size: 55%;
+  }
+}
+
+@media (max-width: 991px) {
+  .header {
+    padding: 2rem 4%;
+  }
+  section {
+    padding: 10rem 4%;
+  }
+  .footer {
+    padding: 2rem 4%;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    background: var(--bg-color);
+  }
+  #menu-icon {
+    display: block;
+  }
+  .Navbar {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    padding: 1rem 4%;
+    background: var(--bg-color);
+    box-shadow: 0.5rem 1rem rgba(0, 0, 0, 0.2);
+  }
+  .navbar a {
+    display: flex;
+    font-size: 2rem;
+    margin: 3rem 0;
+  }
+}
